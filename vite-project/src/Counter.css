@@ -1,0 +1,30 @@
+.inc{
+   height: 150px;
+   width: 250px;
+   box-shadow: 4px 4px 8px rgba(0,0,0,0.2);
+position: relative;
+left: 50px;
+}
+.disp{
+    width: 200px;
+  height: 200px;
+    position: fixed;
+ z-index: 1;
+
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+border-radius: 50%;
+  color: blue;
+  background-color: antiquewhite;
+  border: solid rgb(177, 204, 204)  ;
+  border-width: 10px;
+   box-shadow: 4px 4px 8px rgba(0,0,0,0.2);
+}
+.dec{
+     height: 150px;
+   width: 250px;
+    box-shadow: 4px 4px 8px rgba(0,0,0,0.2);
+    position: relative;
+  right: 50px;
+}
